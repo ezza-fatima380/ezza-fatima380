@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Ezza%20Fatima&fontSize=55&fontAlignY=35&desc=Python%20Learner%20%7C%20CS%20Student&descAlignY=55&animation=fadeIn&fontColor=ffffff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Ezza%20Fatima&fontSize=55&fontAlignY=35&desc=Python%20Learner%20%7C%20SE%20Student&descAlignY=55&animation=fadeIn&fontColor=ffffff"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Hello+World!+%F0%9F%91%8B;CS+Student+%40+University+of+Sargodha;Python+Enthusiast+%F0%9F%90%8D;Always+Learning+%2C+Always+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Hello+World!+%F0%9F%91%8B;SE+Student+%40+University+of+Sargodha;Python+Enthusiast+%F0%9F%90%8D;Always+Learning+%2C+Always+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
 </a>
 
 </div>
@@ -16,7 +16,7 @@ class EzzaFatima:
     def __init__(self):
         self.name       = "Ezza Fatima"
         self.university = "University of Sargodha"
-        self.degree     = "Computer Science"
+        self.degree     = "Software Engineering"
         self.language   = "Python 🐍"
         self.goal       = "Become a skilled software developer"
 
@@ -68,3 +68,5 @@ me.say_hi()
 
 </div>
 ```
+
+-
