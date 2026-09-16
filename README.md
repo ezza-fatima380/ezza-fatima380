@@ -1,31 +1,26 @@
-<div align="center">
+### Hi there 👋, I'm Ezza Fatima
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Ezza%20Fatima&fontSize=55&fontAlignY=35&desc=Python%20Learner%20%7C%20SE%20Student&descAlignY=55&animation=fadeIn&fontColor=ffffff"/>
+SE Student @ University of Sargodha | AI/ML Developer transitioning into Cybersecurity | Learning in Public 🔐
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Hello+World!+%F0%9F%91%8B;SE+Student+%40+University+of+Sargodha;Python+Enthusiast+%F0%9F%90%8D;Always+Learning+%2C+Always+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
-</a>
-
-</div>
+📍 Alipur, Muzafargarh, Pakistan
 
 ---
 
-## 🌸 About Me
 ```python
 class EzzaFatima:
     def __init__(self):
-        self.name       = "Ezza Fatima"
-        self.university = "University of Sargodha"
-        self.degree     = "Software Engineering"
-        self.language   = "Python 🐍"
-        self.goal       = "Become a skilled software developer"
+        self.name        = "Ezza Fatima"
+        self.university  = "University of Sargodha"
+        self.degree      = "Software Engineering"
+        self.language    = "Python 🐍"
+        self.goal        = "Transition into Cybersecurity, powered by an AI/ML foundation"
 
     def say_hi(self):
         print("Thanks for visiting my profile! Let's learn together 🚀")
 
 me = EzzaFatima()
 me.say_hi()
-` ` `
+```
 
 ---
 
@@ -34,8 +29,10 @@ me.say_hi()
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
@@ -44,19 +41,30 @@ me.say_hi()
 
 ## 📂 Projects
 
-| 🗂️ Project | 📝 Description | 🔧 Tech |
-|-----------|---------------|---------|
+| 📁 Project | 📝 Description | 🛠️ Tech |
+|-----------|----------------|---------|
 | 🌸 Iris Data Analysis | Exploratory data analysis & visualization | Python, Pandas, Seaborn |
-| 🔜 Heart Disease Prediction | Coming soon | Python, Scikit-learn |
-| 🔜 House Price Prediction | Coming soon | Python, Scikit-learn |
+| ❤️ Heart Disease Prediction | SVM-based model, 86.89% accuracy | Python, Scikit-learn |
+| 🏠 House Price Prediction | Coming soon | Python, Scikit-learn |
+| 🧫 Cancer Detection Model | AUC Score 1.00 | Python, Scikit-learn |
+| 🎓 EAClarity | AI Agent for Education using NLP & BART | Python, NLP, BART |
+| 🤖 Simple AI Agent | Answers questions & performs basic tasks | Python |
 
 ---
 
 ## 🌱 Currently Learning
 
+- 🔐 Cybersecurity Fundamentals — Networking, Linux, OWASP Top 10
 - 🐍 Python — Core concepts, OOP, File Handling
 - 🤖 AI/ML — Data Analysis, Machine Learning
-- 💻 Problem Solving on Kaggle
+- 🧩 Practicing on TryHackMe / Kaggle
+
+---
+
+## 📝 Journey Log
+
+Documenting my transition from AI/ML into Cybersecurity — one day at a time.
+Follow along on [LinkedIn](https://www.linkedin.com/in/ezza-fatima-1511a338b/).
 
 ---
 
@@ -67,6 +75,3 @@ me.say_hi()
 ⭐ If you like my profile, don't forget to star my repos! ⭐
 
 </div>
-```
-
--
